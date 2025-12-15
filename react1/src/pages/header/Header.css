@@ -1,0 +1,27 @@
+.name{
+    text-align: right;
+    padding: 10px;
+    font-size: 40px;
+}
+
+.navbar-text{
+    padding: 20px;
+
+}
+
+.name{
+    text-decoration: none;
+    color: rgb(12, 98, 163) ;
+}
+
+.text1{
+    color: forestgreen;
+}
+
+.bi{
+    padding-right: 5px;
+}
+
+.no-underline{
+    text-decoration: none;
+}

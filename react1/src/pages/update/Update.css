@@ -1,0 +1,13 @@
+.row{
+    display: block;
+    margin-top: 20px;
+}
+
+.col{
+    padding: 20px;
+}
+
+.text-center{
+    padding: 20px;
+   font-size: medium;
+}

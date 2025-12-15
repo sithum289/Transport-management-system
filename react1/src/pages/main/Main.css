@@ -1,0 +1,17 @@
+.row{
+    display: block;
+    margin-top: 20px;
+}
+
+.col{
+    padding: 20px;
+}
+
+.text-secondary{
+    padding: 20px;
+}
+
+.link{
+    text-decoration: none;
+    color: black;
+}
